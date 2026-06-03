@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá, eu sou Gabriel
 
-<!--
-**gabrielLourenco-dev/gabrielLourenco-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação
+💻 Focado em desenvolvimento web e software
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* JavaScript | Python | Java (básico)
+* HTML | CSS | APIs
+* Front-end e Back-end
+
+## 📌 Projetos
+
+* Aplicação web com consumo de API (Spotifail)
+* Projetos acadêmicos em desenvolvimento web e mobile
+
+## 🎯 Objetivo
+
+Buscando minha primeira oportunidade como estagiário em desenvolvimento de software.
+
+## 📫 Contato
+
+* LinkedIn: https://www.linkedin.com/in/jos%C3%A9-gabriel-990963263/
