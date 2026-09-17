@@ -1,23 +1,23 @@
-# 👋 Olá, eu sou Gabriel
+#  Olá, eu sou Gabriel
 
-🎓 Estudante de Ciência da Computação
-💻 Focado em desenvolvimento web e software
+ Estudante de Ciência da Computação
+ Focado em desenvolvimento web e software
 
-## 🚀 Tecnologias
+##  Tecnologias
 
 * JavaScript | Python | Java (básico)
 * HTML | CSS | APIs
 * Front-end e Back-end
 
-## 📌 Projetos
+##  Projetos
 
 * Aplicação web com consumo de API (Spotifail)
 * Projetos acadêmicos em desenvolvimento web e mobile
 
-## 🎯 Objetivo
+##  Objetivo
 
 Buscando minha primeira oportunidade como estagiário em desenvolvimento de software.
 
-## 📫 Contato
+##  Contato
 
 * LinkedIn: https://www.linkedin.com/in/jos%C3%A9-gabriel-990963263/
